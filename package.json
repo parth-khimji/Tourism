@@ -1,0 +1,17 @@
+{
+  "name": "oman-tourism-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "env -u DATABASE_URL node server.mjs",
+    "build": "tailwindcss -i ./src/input.css -o ./assets/styles.css --minify && node scripts/migrate.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "pg": "^8.23.1"
+  }
+}
